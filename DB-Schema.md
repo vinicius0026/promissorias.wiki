@@ -1,4 +1,4 @@
-
+![](https://user-images.githubusercontent.com/3792147/41755332-219c18ea-75ad-11e8-9e8d-a6dbd90f3e30.png)
 
 Quick Database Diagram Code:
 ```
